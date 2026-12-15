@@ -1,5 +1,9 @@
 # Abgleich mit dem laufenden S20 FE — 04.11.2026
 
+Neuere NFC-Diagnose vom 15.12.2026:
+[Voller Flipper-Vault, Wiederherstellung und erfolgreicher Signaturtest](NFC-VAULT-RECOVERY.md).
+Die folgenden Angaben beschreiben weiterhin den historischen Stand vom 04.11.2026.
+
 Dieser Stand ergänzt Kali Lock Commit `1f91ad6bd969` um die bereits lokal
 vorhandenen Bluetooth-Kernelanpassungen und die Wiederherstellung der aktuell
 verwendeten NFC-Live-Hooks. Kein Kernel-/ROM-Flash wurde durchgeführt.

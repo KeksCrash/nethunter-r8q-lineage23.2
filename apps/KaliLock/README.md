@@ -4,6 +4,18 @@ Neonrote Oberfläche auf schwarzem Hintergrund. Reduzierte Oberfläche mit Entsp
 `de.nethunter.flipperunified`; vorhandene Registrierung und verschlüsseltes Passwort
 bleiben bei einem signaturgleichen Update erhalten. Kein NFC-UID-Unlock.
 
+## NFC-Diagnose: ZeroFIDO im Flipper-Vault
+
+Wenn NFC-Kontakt und PIN-Authentifizierung funktionieren, aber Registrierung
+oder Signaturprüfung scheitern, auch den freien Platz **im Vault** prüfen.
+Freier SD-Speicher sagt nichts über den freien Platz des verschlüsselten
+Dateisystems aus. Ein voller Vault verursachte am 15.12.2026 leere
+ZeroFIDO-Schlüsseldateien, `CTAP2_STATUS_0x28` bei der Registrierung und
+`CTAP2_STATUS_0x2E` beim Signaturtest.
+
+Belegter Fehler, datenbewahrende Wiederherstellung und erfolgreicher Hardwaretest:
+[NFC-VAULT-RECOVERY.md](NFC-VAULT-RECOVERY.md).
+
 ## Erste Entsperrung nach einem Neustart
 
 `NFC einrichten & prüfen` bietet einen durchgehenden Ablauf.
